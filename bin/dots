@@ -152,6 +152,7 @@ source "$DOTS_DIR/groups/tmux/tmux_setup.sh"
 source "$DOTS_DIR/groups/fd/fd_setup.sh"
 source "$DOTS_DIR/groups/fzf/fzf_setup.sh"
 source "$DOTS_DIR/groups/sh/sh_setup.sh"
+source "$DOTS_DIR/groups/skills/skills_setup.sh"
 
 # nvim
 source "$DOTS_DIR/groups/nvm/nvm_setup.sh"
