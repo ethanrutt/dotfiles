@@ -94,7 +94,7 @@ case $ID in
         sudo apt -q update && sudo apt -q upgrade
         install_with_package_manager apt git
     ;;
-    arch)
+    arch|omarchy)
         echo -e "${BLUE}update all packages${ENDCOLOR}"
         sudo pacman -Syu
 
